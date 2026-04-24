@@ -1,4 +1,4 @@
-const GENRES = {
+{
     "🌍 Nature & Places": {
         "Beach": ["Sand", "Ocean", "Vacation", "Swimsuit", "Waves"],
         "Mountain": ["Peak", "Climb", "Rocky", "Summit", "Alpine"],
@@ -348,4 +348,4 @@ const GENRES = {
         "Concert": ["Live", "Band", "Merch", "Crowd", "Show"],
         "Festival": ["Outdoor", "Stage", "Music", "Food", "Camping"]
     }
-};
+}
