@@ -1,0 +1,74 @@
+{
+    "🌍 Nature & Places": [
+        "Beach", "Mountain", "Forest", "Ocean", "Desert", "River", "Cave", "Waterfall", "Island", "Volcano",
+        "Grand Canyon", "Niagara Falls", "Everest", "Sahara", "Amazon", "Hawaii", "Switzerland", "Bali", "Iceland",
+        "Northern Lights", "Rainforest", "Savanna", "Glacier", "Cliffside", "Hot Springs", "Coral Reef",
+        "Pacific Northwest", "Swiss Alps", "Outback"
+    ],
+    "🍕 Food & Drinks": [
+        "Pizza", "Burger", "Sushi", "Tacos", "Pasta", "Ice Cream", "Chocolate", "Pancakes", "Coffee", "Soda",
+        "French Fries", "Donut", "Cookie", "Cake", "Milkshake", "Hot Dog", "Nachos", "Waffles", "Popcorn",
+        "Boba Tea", "Matcha Latte", "Cold Brew", "Avocado Toast", "Ramen", "Pho", "Korean BBQ",
+        "Takis", "Hot Cheetos", "Chipotle Bowl", "Smoothie Bowl", "Acai Bowl", "Energy Drink",
+        "Iced Caramel Macchiato", "Street Food", "Food Truck", "Midnight Snack", "White Monster"
+    ],
+    "🎬 Movies & TV": [
+        "Harry Potter", "Star Wars", "Lord of the Rings", "Spider-Man", "Batman", "Barbie", "Frozen", "Shrek",
+        "Toy Story", "The Office", "Stranger Things", "Wednesday", "Friends", "Game of Thrones", "Squid Game",
+        "Breaking Bad", "Euphoria", "The Last of Us", "Marvel", "DC", "Minions", "Cars",
+        "Avatar", "Hunger Games", "Twilight", "Rick and Morty", "Family Guy",
+        "South Park", "Black Mirror", "Anime", "Studio Ghibli"
+    ],
+    "🏅 Sports": [
+        "Soccer", "Basketball", "Football", "Baseball", "Tennis", "Golf", "Swimming", "Volleyball", "Hockey",
+        "Skateboarding", "Surfing", "Running", "Yoga", "Boxing", "Wrestling",
+        "Formula 1", "MMA", "CrossFit", "Pilates", "Pickleball", "Snowboarding", "Skiing",
+        "Parkour", "Esports", "Fantasy Football", "Streetball", "Powerlifting"
+    ],
+    "🌆 Famous Places": [
+        "Eiffel Tower", "Statue of Liberty", "Great Wall", "Colosseum", "Taj Mahal", "Pyramids", "Big Ben",
+        "Times Square", "Hollywood", "Disneyland", "Las Vegas", "Venice", "Santorini", "Machu Picchu",
+        "Burj Khalifa", "Sydney Opera House", "Central Park", "Golden Gate Bridge",
+        "Shibuya Crossing", "Louvre", "Mount Fuji", "Petra", "Chichen Itza"
+    ],
+    "🐾 Animals": [
+        "Dog", "Cat", "Elephant", "Lion", "Tiger", "Giraffe", "Penguin", "Dolphin", "Panda", "Monkey",
+        "Kangaroo", "Sloth", "Owl", "Butterfly", "Dragonfly", "Horse", "Rabbit", "Fox", "Wolf",
+        "Axolotl", "Capybara", "Red Panda", "Otter", "Frog", "Gecko", "Hedgehog",
+        "Raccoon", "Squirrel", "Seal", "Shark", "Octopus", "Jellyfish"
+    ],
+    "⭐ Famous People": [
+        "Taylor Swift", "Beyoncé", "Elon Musk", "Messi", "Ronaldo", "Michael Jackson", "Selena Gomez",
+        "Dwayne Johnson", "Tom Cruise", "Leonardo DiCaprio", "Lady Gaga", "Ariana Grande", "Justin Bieber",
+        "Barack Obama", "Einstein", "Marilyn Monroe", "Elvis Presley", "Mozart", "Shakespeare",
+        "Billie Eilish", "Travis Scott", "Drake", "Kanye West", "Zendaya", "Timothée Chalamet",
+        "MrBeast", "PewDiePie", "Kai Cenat", "Adin Ross", "IShowSpeed", "Olivia Rodrigo"
+    ],
+    "🎮 Games & Tech": [
+        "Minecraft", "Fortnite", "Roblox", "Among Us", "Mario", "Pokémon", "Zelda", "PlayStation", "Xbox",
+        "iPhone", "Android", "Instagram", "TikTok", "YouTube", "Netflix", "Spotify", "Google", "Facebook",
+        "Discord", "Twitch", "VR Headset", "AI", "ChatGPT", "Snapchat",
+        "Call of Duty", "GTA", "Valorant", "League of Legends", "CS:GO", "Elden Ring", "Indie",
+        "Streaming Setup", "RGB Lights", "Mechanical Keyboard"
+    ],
+    "🏆 Everyday Objects": [
+        "Phone", "Laptop", "TV", "Remote", "Shoes", "Hat", "Glasses", "Backpack", "Umbrella", "Bicycle",
+        "Guitar", "Camera", "Watch", "Wallet", "Keys", "Coffee Mug", "Water Bottle", "Blanket", "Pillow",
+        "Headphones", "AirPods", "Charger", "Power Bank", "LED Lights", "Ring Light",
+        "Gaming Chair", "Desk", "Notebook", "Pen", "Whiteboard", "Sticker"
+    ],
+    "🧠 Internet & Gen Z Culture": [
+        "Memes", "Going Viral", "POV", "Main Character Energy", "Side Eye",
+        "Rizz", "NPC", "Sigma", "Delulu", "Touch Grass", "Mid", "Glow Up",
+        "Cancel Culture", "Stan Twitter", "FYP", "Doomscrolling", "Clout",
+        "Corecore", "Cottagecore", "Dark Academia", "Clean Girl Aesthetic",
+        "That Girl", "GRWM", "Storytime", "Unboxing", "Life Hack", "Six-Seven"
+    ],
+    "🎧 Music & Vibes": [
+        "Pop", "Hip Hop", "Rap", "Rock", "Indie", "EDM", "Jazz", "Classical",
+        "Lo-fi", "Phonk", "K-pop", "Afrobeats", "R&B", "Hyperpop",
+        "Sad Songs", "Hype Songs", "Chill Vibes", "Gym Playlist",
+        "Late Night Drive", "Summer Hits", "Throwbacks", "SoundCloud",
+        "Vinyl", "Concert", "Festival"
+    ]
+}
